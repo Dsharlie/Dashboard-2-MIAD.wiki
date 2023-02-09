@@ -6,4 +6,6 @@ Acontinuación veran el link del dashboard realizado con una base de datos que n
 
 [Descripcion de variables en base de datos original](https://github.com/Dsharlie/Dashboard-2-MIAD/wiki/Descripci%C3%B3n-de-variables-en-base-de-datos-original:)
 
+[Variables luego de modeladas](https://github.com/Dsharlie/Dashboard-2-MIAD/wiki/Variables-luego-de-modeladas)
+
 

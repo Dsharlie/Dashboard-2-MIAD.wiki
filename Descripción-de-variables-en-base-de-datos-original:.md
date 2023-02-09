@@ -1,6 +1,6 @@
 Descripción de variables en base de datos original:
 
-<img width="480" alt="Tabla 1" src="https://user-images.githubusercontent.com/124895740/217954916-43726a43-4657-4d3d-9d9c-d14be74112e2.png">
+<img width="900" alt="Tabla 1" src="https://user-images.githubusercontent.com/124895740/217954916-43726a43-4657-4d3d-9d9c-d14be74112e2.png">
 
 
 

@@ -4,4 +4,6 @@ Acontinuación veran el link del dashboard realizado con una base de datos que n
 
 [Conoce cuanto ganan las personas en el mundo](https://lookerstudio.google.com/reporting/75734a27-2197-459a-9164-37968f91a8ae)
 
+[Descripcion de variables en base de datos original](https://github.com/Dsharlie/Dashboard-2-MIAD/wiki/Descripci%C3%B3n-de-variables-en-base-de-datos-original:)
+
 

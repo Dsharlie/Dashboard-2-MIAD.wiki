@@ -4,15 +4,15 @@ A continuación se presentan los pasos que se deben llevar a cabo para actualiza
  
 Actualizada desde “Ask A Manager Salary Survey 2021” de AskAManager.org en el siguiente link [Base de datos en drive](https://docs.google.com/spreadsheets/d/1IPS5dBSGtwYVbjsfbaMCYIWnOuRmJcbequohNxCyGVw/edit?resourcekey#gid=1625408792)
 
-**2. Limpiar los campos de “País donde trabaja” y “Ciudan donde trabaja”**
+**2. Limpiar los campos de “País donde trabaja” y “Ciudad donde trabaja”**
 
 2.1. Para estos campos se trabajo directamente en el modelado de datos de lookerstudio, se dirigen a la parte de **Recursos** - luego **Gestionar las bases de datos añadidas** -  dar click en la base a **Editar**
 
 En esta parte se puede editar y describir las variables.
 
-Para este casos se debe cambiar el tipo de dato en ciudad y pais por datos geográficos, al quedar cambiados saldra una imagen del mundo que significa que ya quedo cambiado.
+Para este caso se debe cambiar el tipo de dato en ciudad y país por datos geográficos, al quedar cambiados saldrá una imagen del mundo que significa que ya quedo cambiado.
 
-2.2. Para el campo de Estado en EEUU donde trabaja se hace un modelado un poco mas extenso, para este caso se uso un **script** como el siguiente
+2.2. Para el campo de Estado en EEUU donde trabaja se hace un modelado un poco más extenso, para este caso se usó un **script** como el siguiente
 
 `CASE
 WHEN TRIM(LOWER(País - Sucio)) IN ( "u.s.", "united states", "us", "america", "the united states", "the us", "u. s", "u. s.", "u.a.", "u.s", "u.s.", "u.s>", "u.sa", "ua", "u.s.a.", "usa", "u.s.a", "uxz", "united y", "united statss", "uniteed states", "usa (company is based in a us territory, i work remote)", "usa-- virgin islands", "usa, but for foreign gov't", "uniited states", "unite states", "united states", "united states of america", "unites states", "usa tomorrow", "unitef stated", "united states of american", "united stares", "united state", "united state of america", "united stated", "united stateds", "united states is america", "unitedstates" ) THEN "USA"
@@ -26,7 +26,7 @@ END`
 
 **3. Calcular y modelar los campos de ingresos salariales**
 
-Para poder calcular los datos numericos en monedas, se debe entender que los datos no son homogeneos de acuerdo a sus diferentes tipos de monedas, para ello se deben cambiar con un sript de la siguiente manera:
+Para poder calcular los datos numericos en monedas, se debe entender que los datos no son homogeneos de acuerdo a sus diferentes tipos de monedas, para ello se deben cambiar con un script de la siguiente manera:
 
 3.1. usar el siguiente **script** para el campo **Salario Anual en COP"
 
@@ -73,9 +73,9 @@ Para poder calcular los datos numericos en monedas, se debe entender que los dat
 
 4.2.  Nombrar el campo **Ingresos totales en COP**" finalmente se guardan los cambios, se cambia el tipo de dato por Moneda COP.
 
-**5. Cambiar los demas tipos de variables**
+**5. Cambiar los demás tipos de variables**
 
-Para los demas campos que no correspondan al formato cargado desde que se sube la base de datos se debe cambiar el tipo y dar una descripción para entender mejor el campo de la siguiente manera:
+Para los demás campos que no correspondan al formato cargado desde que se sube la base de datos se debe cambiar el tipo y dar una descripción para entender mejor el campo de la siguiente manera:
 
 <img width="443" alt="tabla 3" src="https://user-images.githubusercontent.com/124895740/217968604-9b1be04b-8d04-4edd-8e0b-0c0712a80dea.png">
 

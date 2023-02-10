@@ -10,3 +10,5 @@ Acontinuación veran el link del dashboard realizado con una base de datos que n
 
 [Variables luego de modeladas](https://github.com/Dsharlie/Dashboard-2-MIAD/wiki/Variables-luego-de-modeladas)
 
+[Paso a paso para actualizar el modelo de datos](https://github.com/Dsharlie/Dashboard-2-MIAD/wiki/Paso-a-paso-para-actualizar-los-datos)
+
